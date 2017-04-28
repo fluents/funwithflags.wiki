@@ -64,3 +64,5 @@ var obj = require('../')(args, opts)
 const argv = obj.argv
 
 ```
+
+<img width="452" alt="screen shot 2017-04-28 at 1 50 35 am" src="https://cloud.githubusercontent.com/assets/4022631/25521598/1c3fbd04-2bb5-11e7-953d-8fd43ad5c816.png">
